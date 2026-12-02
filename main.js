@@ -26,6 +26,9 @@ function randomEmptyCell() {
   }
 }
 
+// generate a function that allows sound
+
+
 function spawnFloor() {
   state.enemies = [];
   state.coins = [];
